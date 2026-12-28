@@ -12,34 +12,29 @@
 // Couple names
 // ---------------------------------------------------------------------------
 // Two casings are needed: literal caps for hero/heading treatments
-// (SANTHIYA, KARTHIK), and title case for mid-sentence prose (Page 5 story,
-// slideshow byline). The title-case spelling is the only literal — the caps
-// version is derived from it, so changing a name is a true single-place edit.
-//
-// Spelling note: the source project's folder is named
-// "karthik-sandhiya-invitation", but every rendered string in it — hero,
-// closing, page metadata, README — spells the bride's name "Santhiya" with
-// a "t". That spelling is used here.
-export const BRIDE_NAME_TITLE = 'Santhiya';
-export const GROOM_NAME_TITLE = 'Karthik';
+// (BRINDHA, MADHUBALAN), and title case for mid-sentence prose. The
+// title-case spelling is the only literal — the caps version is derived from
+// it, so changing a name is a true single-place edit.
+export const BRIDE_NAME_TITLE = 'Brindha';
+export const GROOM_NAME_TITLE = 'Madhubalan';
 export const BRIDE_NAME = BRIDE_NAME_TITLE.toUpperCase();
 export const GROOM_NAME = GROOM_NAME_TITLE.toUpperCase();
-export const BRIDE_NAME_TAMIL = 'சந்தியா';
-export const GROOM_NAME_TAMIL = 'கார்த்திக்';
+export const BRIDE_NAME_TAMIL = 'பிருந்தா';
+export const GROOM_NAME_TAMIL = 'மதுபாலன்';
 export const COUPLE_AMPERSAND = '&';
 // Groom first, matching the project name and the page title
-// ("Karthik weds Santhiya") and the hero, which stacks KARTHIK above
-// SANTHIYA. Used in the WhatsApp RSVP message and the photo alt text, so
+// ("Madhubalan weds Brindha") and the hero, which stacks MADHUBALAN above
+// BRINDHA. Used in the WhatsApp RSVP message and the photo alt text, so
 // the order the guest reads is the same everywhere.
 export const COUPLE_NAMES_AND_TITLE = `${GROOM_NAME_TITLE} & ${BRIDE_NAME_TITLE}`;
 
 // Parents. Stored without the "Mr."/"Mrs." honorifics — those are part of the
 // invitation's phrasing and live in the paragraph blocks below, so these stay
 // reusable anywhere the bare name is wanted.
-export const BRIDE_FATHER_NAME = 'K. Saminathan';
-export const BRIDE_MOTHER_NAME = 'S. Thilagavathi';
-export const GROOM_FATHER_NAME = 'K. Gopal';
-export const GROOM_MOTHER_NAME = 'G. Ranjani Devi';
+export const BRIDE_FATHER_NAME = 'K. Vellaichamy';
+export const BRIDE_MOTHER_NAME = 'V. Manimegalai';
+export const GROOM_FATHER_NAME = 'K. Kannan';
+export const GROOM_MOTHER_NAME = 'K. Chandra';
 
 // ---------------------------------------------------------------------------
 // PAGE 1 — hero
@@ -303,7 +298,7 @@ export const WHATSAPP_RSVP_LABEL = 'RSVP on WhatsApp';
 // '919876543210'). Leave as an empty string to keep the button inert; the
 // button only becomes a link once a number is set, so a missing number can
 // never ship as a broken wa.me/ URL.
-export const RSVP_WHATSAPP_NUMBER = '919159725273';
+export const RSVP_WHATSAPP_NUMBER = '918248456862';
 
 export const RSVP_WHATSAPP_MESSAGE = `Hello! We'd love to RSVP for ${COUPLE_NAMES_AND_TITLE}'s wedding.`;
 
@@ -329,13 +324,13 @@ export const COUNTING_THE_DAYS = 'Counting the Days';
 // would change the rendered bytes; keep both forms explicit here instead.
 //
 // The countdown targets the wedding itself (Muhurtham, the principal
-// ceremony) on the
-// morning of 25 October 2026. The "+05:30" offset is significant: without it
-// the target would be read in the viewer's own timezone, so anyone outside
-// India would see the countdown hit zero at the wrong moment.
-export const WEDDING_DATE_ISO = '2026-10-25T10:30:00+05:30';
-export const WEDDING_DATE_DISPLAY = '25 October 2026';
-export const WEDDING_TIME_DISPLAY = '10:30 AM';
+// ceremony) on the morning of 01 February 2027. The "+05:30" offset is
+// significant: without it the target would be read in the viewer's own
+// timezone, so anyone outside India would see the countdown hit zero at the
+// wrong moment.
+export const WEDDING_DATE_ISO = '2027-02-01T09:15:00+05:30';
+export const WEDDING_DATE_DISPLAY = '01 February 2027';
+export const WEDDING_TIME_DISPLAY = '9:15 AM';
 
 export const WEDDING_VENUE_ADDRESS = ['Thirukarakavur, Papanasam,', 'Tamil Nadu – 614302'];
 
@@ -359,24 +354,11 @@ export const WEDDING_VENUE_MAPS_URL = `https://www.google.com/maps/search/?api=1
 // ---------------------------------------------------------------------------
 export const CEREMONY_DAYS = [
   {
-    day: '24',
-    month: 'OCT',
-    weekday: 'SATURDAY',
+    day: '01',
+    month: 'FEB',
+    weekday: 'MONDAY',
     events: [
-      // The Tamil name for each ceremony is carried in the `tamil` field and
-      // rendered beside the English one, so the romanised form (Nalangu /
-      // Nichayathartham) is not repeated in brackets here.
-      { name: 'Haldi', tamil: 'நலங்கு', time: '3:00 PM', icon: 'haldi' },
-      { name: 'Engagement', tamil: 'நிச்சயதார்த்தம்', time: '5:30 PM', icon: 'ring' },
-      { name: 'Reception', tamil: 'வரவேற்பு', time: '6:30 PM onwards', icon: 'reception' },
-    ],
-  },
-  {
-    day: '25',
-    month: 'OCT',
-    weekday: 'SUNDAY',
-    events: [
-      { name: 'Wedding', tamil: 'திருமணம்', time: '10:30 – 11:00 AM', icon: 'temple', principal: true },
+      { name: 'Wedding', tamil: 'திருமணம்', time: '9:15 – 10:30 AM', icon: 'temple', principal: true },
     ],
   },
 ];

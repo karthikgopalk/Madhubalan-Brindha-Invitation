@@ -22,7 +22,9 @@ import Page1 from './pages/Page1';
 import Page2 from './pages/Page2';
 import Page3 from './pages/Page3';
 import Page4 from './pages/Page4';
-import Page5 from './pages/Page5';
+// Page5 (couple photos / our story) is removed at the user's request —
+// the component and its styles are kept as-is, just not rendered.
+// import Page5 from './pages/Page5';
 import Page6 from './pages/Page6';
 // Page7 (countdown timer page) is temporarily hidden at the user's request —
 // the component and its code are kept as-is, just not rendered, until told
@@ -68,7 +70,6 @@ export default function App() {
             <Page2 ref={page2Ref} page3Ref={page3Ref} />
             <Page3 ref={page3Ref} />
             <Page4 />
-            <Page5 />
             <Page6 />
           </div>
         </div>

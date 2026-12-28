@@ -121,7 +121,7 @@ export default function CountdownBand() {
           that glyph is missing from a good number of system fonts and would
           render as a tofu box on those devices.
           The whole group is one labelled image so a screen reader says
-          "Karthik loves Santhiya" instead of spelling out "K", "S". */}
+          "Madhubalan loves Brindha" instead of spelling out "M", "B". */}
       <div className="cdb-monogram" role="img" aria-label={MONOGRAM_A11Y}>
         <span className="cdb-monogram-letter" aria-hidden="true">
           {MONOGRAM_INITIALS.groom}
